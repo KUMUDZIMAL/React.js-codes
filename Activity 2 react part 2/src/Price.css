@@ -1,0 +1,24 @@
+.main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 100px;
+    background-color: yellow;
+    color: black;
+  position: relative;
+  bottom: 200px;
+
+}
+.mainBox{
+    height: 60vh; /* Full viewport height */
+    width: 100vw;   
+}
+h5{
+    font-size: 30px;
+
+}
+#old{
+position: relative;
+right: 25px;
+}

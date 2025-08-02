@@ -1,0 +1,25 @@
+.mainBox{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    height: 60vh; /* Full viewport height */
+    width: 100vw;
+
+}
+.box1{
+    width: 27%;
+    height: 50px;
+   
+ 
+}
+.box2{
+    width:27%;
+    height:50px;
+
+
+}
+.box3{
+    width: 27%;
+    height:50px;
+
+}

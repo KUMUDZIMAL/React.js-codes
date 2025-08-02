@@ -1,0 +1,23 @@
+#BOX{
+    background-color: aqua;
+    width: 27%;
+    height: 260px;
+    color: black;
+}
+#mainBox{
+    height: 60vh; /* Full viewport height */
+    width: 100vw;
+}
+#TITLE{
+    text-align: center;
+    position: relative;
+    top:20px;
+    font-weight: bolder;
+    font-size: 25px;
+}
+li{
+    position: relative;
+    top:50px;
+    font-weight:500;
+    font-size: 20px;
+}

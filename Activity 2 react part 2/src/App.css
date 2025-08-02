@@ -1,0 +1,23 @@
+
+#box {
+border: 2px white solid;
+  height: 70vh; /* Full viewport height */
+  width: 100vw; /* Full viewport width */
+  background-color: yellowgreen;
+position: relative;
+bottom: 100px;
+}
+
+#title {
+  color:black; /* Dark text color */
+  font-size: 24px; /* Font size */
+  font-weight: bold; /* Bold text */
+  text-align: center;
+
+ 
+}
+#tp{
+  display: flex;
+  height: 60vh; /* Full viewport height */
+  width: 100vw;
+}
